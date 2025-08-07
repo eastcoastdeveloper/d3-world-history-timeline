@@ -1,0 +1,33 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  color: black;
+  background-color: white;
+  font-family: sans-serif;
+  margin: 30px;
+  background: #f9f9f9;
+}
+
+svg {
+  width: 100%;
+  min-width: 600px;
+  height: 300px;
+  border-bottom: 1px solid #ccc;
+}
+
+.event-line {
+  stroke: #999;
+  stroke-width: 1;
+}
+
+.event-circle {
+  fill: steelblue;
+}
+
+.event-label {
+  font-size: 12px;
+  text-anchor: middle;
+  fill: #333;
+}
